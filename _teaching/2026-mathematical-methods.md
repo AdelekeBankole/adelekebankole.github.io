@@ -1,5 +1,5 @@
 ---
-title: "Natural Sciences Tripos: Exercise classes and Supervision in Mathematical Methods"
+title: "Natural Sciences Tripos: Exercise classes and Supervision in Mathematical Methods I"
 collection: teaching
 type: "Bachelor course"
 permalink: /teaching/2026-Michaelmas-Term-teaching-MM
