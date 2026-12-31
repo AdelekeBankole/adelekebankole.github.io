@@ -4,7 +4,6 @@ title: Research
 permalink: /research/
 author_profile: true
 ---
-======
 * Mathematical Modeling and Simulation
 * Partial Differential Equations
 * Advanced Numerical Approximation Techniques - Finite Volume, Finite Element, High-order Methods
