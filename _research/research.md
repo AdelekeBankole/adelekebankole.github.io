@@ -4,7 +4,6 @@ title: Research
 permalink: /research/
 author_profile: true
 ---
-Research Interests
 ======
 * Mathematical Modeling and Simulation
 * Partial Differential Equations
